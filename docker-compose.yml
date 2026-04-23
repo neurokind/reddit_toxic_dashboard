@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      REDDIT_PARQUET_PATH: /app/reddit_context_predictions.parquet
+    volumes:
+      - ./reddit_context_predictions.parquet:/app/reddit_context_predictions.parquet:ro
